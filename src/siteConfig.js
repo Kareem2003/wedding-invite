@@ -10,7 +10,7 @@ export const siteConfig = {
 
   // Formspree (or any form-endpoint service) form ID.
   // Sign up free at https://formspree.io, create a form, paste the endpoint below.
-  formEndpoint: "https://formspree.io/f/YOUR_FORM_ID",
+  formEndpoint: "https://formspree.io/f/xnjeebdg",
 
   // Google Maps embed link (Share → Embed a map → copy the src="..." URL)
   mapEmbedSrc:
