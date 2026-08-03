@@ -11,17 +11,16 @@ export default function RSVPForm({ t, formEndpoint, id }) {
     setStatus(STATUS.SENDING);
     const form = e.target;
     try {
-      const res = await fetch(formEndpoint, {
+      await fetch(formEndpoint, {
         method: "POST",
-        headers: { Accept: "application/json" },
-        body: new FormData(form),
+        mode: "no-cors", // Crucial to prevent CORS issues when Google Apps Script redirects
+        headers: {
+          "Content-Type": "application/x-www-form-urlencoded",
+        },
+        body: new URLSearchParams(new FormData(form)),
       });
-      if (res.ok) {
-        setStatus(STATUS.SUCCESS);
-        form.reset();
-      } else {
-        setStatus(STATUS.ERROR);
-      }
+      setStatus(STATUS.SUCCESS);
+      form.reset();
     } catch {
       setStatus(STATUS.ERROR);
     }

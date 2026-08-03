@@ -10,8 +10,9 @@ export const siteConfig = {
 
   // Formspree (or any form-endpoint service) form ID.
   // Sign up free at https://formspree.io, create a form, paste the endpoint below.
-  formEndpoint: "https://formspree.io/f/xnjeebdg",
+  formEndpoint: "https://script.google.com/macros/s/AKfycbzEL2vee5hRM4aFQSUCYtAdOF39doxKTNpeL36IK6spcCF-7UcXgexAOdnrJSuHGgLotA/exec",
 
+  DeploymentID: "AKfycbzEL2vee5hRM4aFQSUCYtAdOF39doxKTNpeL36IK6spcCF-7UcXgexAOdnrJSuHGgLotA",
   // Google Maps embed link (Share → Embed a map → copy the src="..." URL)
   mapEmbedSrc:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d609.1409369661919!2d31.32177080063705!3d30.082278153866415!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583fe5698c7cb9%3A0x66550542daa335e9!2sLe%20Ciel%20Hotel!5e1!3m2!1sen!2seg!4v1785712583233!5m2!1sen!2seg",
